@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Simulate, Build, Deploy Engineering Workflow">
+  <!-- Crisp Editorial White Surface -->
+  <rect x="0.5" y="0.5" width="1199" height="209" rx="20" fill="#FFFFFF" stroke="#DFDFE3" stroke-width="1"/>
+
+  <!-- Left Pill Tag (Zenrixa "• About Us") -->
+  <rect x="34" y="28" width="142" height="26" rx="13" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="48" cy="41" r="2.8" fill="#C85A1E"/>
+  <text x="58" y="45" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#18181B" letter-spacing="0.8">FOCUS // 2026</text>
+
+  <!-- Two-Tone Editorial Copy (Zenrixa signature) -->
+  <text x="410" y="46" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600" fill="#0A0A0A" letter-spacing="-0.4">
+    I engineer intelligent physical systems <tspan fill="#76767B" font-weight="400">from bare-metal</tspan>
+  </text>
+  <text x="410" y="76" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="400" fill="#76767B" letter-spacing="-0.4">
+    firmware and TinyML inference to ROS 2 autonomy and digital twins.
+  </text>
+
+  <!-- 4 Giant Pill Chain: Simulate | Build | -> | Deploy -->
+  <g transform="translate(34, 108)">
+    <!-- Pill 1: Simulate -->
+    <rect x="0" y="0" width="274" height="74" rx="37" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+    <text x="137" y="44" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#18181B" letter-spacing="-0.4">Simulate</text>
+
+    <!-- Pill 2: Build (Solid Burnt Copper matching Zenrixa's signature copper pill) -->
+    <rect x="286" y="0" width="274" height="74" rx="37" fill="#C85A1E"/>
+    <rect x="287" y="1" width="272" height="72" rx="36" fill="none" stroke="#E07A38" stroke-width="1"/>
+    <text x="423" y="44" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#FFFFFF" letter-spacing="-0.4">Build</text>
+
+    <!-- Pill 3: Arrow (Obsidian Black) -->
+    <rect x="572" y="0" width="274" height="74" rx="37" fill="#080808"/>
+    <line x1="670" y1="37" x2="744" y2="37" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 730 24 L 746 37 L 730 50" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Pill 4: Deploy (Architectural Gray) -->
+    <rect x="858" y="0" width="274" height="74" rx="37" fill="#E3E3E4" stroke="#D4D4D8" stroke-width="1"/>
+    <text x="995" y="44" text-anchor="middle" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#52525B" letter-spacing="-0.4">Deploy</text>
+  </g>
+</svg>

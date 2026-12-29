@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 195" width="1200" height="195" role="img" aria-label="Technical Stack and Hardware Bench">
+  <rect x="0.5" y="0.5" width="1199" height="194" rx="20" fill="#080808" stroke="#222226" stroke-width="1"/>
+
+  <text x="36" y="34" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#E07A38" letter-spacing="1.4">// HARDWARE BENCH &amp; ENGINEERING STACK</text>
+  <text x="1164" y="34" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#71717A" letter-spacing="1">SILICON TO SIMULATION</text>
+  <line x1="36" y1="48" x2="1164" y2="48" stroke="#1E1E24" stroke-width="1"/>
+
+  <g transform="translate(36, 72)">
+    <text x="0" y="10" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#71717A">01 / EMBEDDED &amp; EDGE AI</text>
+    <text x="0" y="38" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Bare-Metal Intelligence</text>
+    <text x="0" y="64" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#A1A1AA">Arduino UNO Q · MAX32655FTHR · Jetson Orin Nano</text>
+    <text x="0" y="83" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#A1A1AA">ESP32 / ESP-NOW · Raspberry Pi 4 · ONNX · 1D-CNN</text>
+    <text x="0" y="105" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#E07A38">PYTORCH · TFLITE · CMSIS-DSP</text>
+  </g>
+
+  <line x1="405" y1="68" x2="405" y2="174" stroke="#1E1E24" stroke-width="1"/>
+
+  <g transform="translate(430, 72)">
+    <text x="0" y="10" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#71717A">02 / AUTONOMY &amp; VISION</text>
+    <text x="0" y="38" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Sim-to-Real Pipelines</text>
+    <text x="0" y="64" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#A1A1AA">ROS 2 (Humble, Jazzy) · CARLA 0.9.16 · IPG CarMaker</text>
+    <text x="0" y="83" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#A1A1AA">Gazebo · OpenDRIVE · YOLOv12m · YOLOv11-seg · BoT-SORT</text>
+    <text x="0" y="105" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#E07A38">OPENCV · CAN-BUS · MQTT</text>
+  </g>
+
+  <line x1="805" y1="68" x2="805" y2="174" stroke="#1E1E24" stroke-width="1"/>
+
+  <g transform="translate(830, 72)">
+    <text x="0" y="10" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700" fill="#71717A">03 / MECHATRONICS &amp; FULL-STACK</text>
+    <text x="0" y="38" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">CAD, Control &amp; WebGL</text>
+    <text x="0" y="64" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#A1A1AA">Python · C++ · Embedded C · Verilog · Three.js</text>
+    <text x="0" y="83" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#A1A1AA">SolidWorks · KiCad · Blender · ABB RobotStudio · Vivado</text>
+    <text x="0" y="105" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#E07A38">QUANTUM MINOR · GATE 2027</text>
+  </g>
+</svg>

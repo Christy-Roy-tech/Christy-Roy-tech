@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 320" width="580" height="320" role="img" aria-label="SonoGuard — Acoustic Mesh">
+  <rect x="0.5" y="0.5" width="579" height="319" rx="22" fill="#080808" stroke="#222226" stroke-width="1"/>
+
+  <!-- Top Row: Index + Award Badge + Circular Arrow -->
+  <text x="28" y="38" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#71717A">02</text>
+  <rect x="54" y="22" width="185" height="22" rx="11" fill="#141417" stroke="#E07A38" stroke-width="1"/>
+  <text x="147" y="36.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#E07A38">TOP 15 · DIGIKEY CONTEST</text>
+
+  <circle cx="536" cy="34" r="16" fill="#18181B" stroke="#2E2E34" stroke-width="1"/>
+  <path d="M 531 39 L 541 29 M 533 29 L 541 29 L 541 37" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Center Geometric Engineering Schematic -->
+  <g transform="translate(0, 56)">
+    
+  <rect x="28" y="6" width="524" height="122" rx="14" fill="#0E0E11" stroke="#1E1E24" stroke-width="1"/>
+  <text x="46" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#71717A">48 KHZ CMSIS-DSP FFT // MAX32655FTHR + MAX9867</text>
+  <text x="534" y="28" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#E07A38">BLE MESH ALERT</text>
+  <g transform="translate(46, 46)">
+    <rect x="0" y="48" width="12" height="22" rx="2" fill="#27272A"/>
+    <rect x="18" y="34" width="12" height="36" rx="2" fill="#3F3F46"/>
+    <rect x="36" y="24" width="12" height="46" rx="2" fill="#52525B"/>
+    <rect x="54" y="42" width="12" height="28" rx="2" fill="#3F3F46"/>
+    <rect x="72" y="16" width="12" height="54" rx="2" fill="#E07A38"/>
+    <rect x="90" y="4" width="12" height="66" rx="2" fill="#FFFFFF"/>
+    <rect x="108" y="20" width="12" height="50" rx="2" fill="#E07A38"/>
+    <rect x="126" y="38" width="12" height="32" rx="2" fill="#52525B"/>
+    <rect x="144" y="46" width="12" height="24" rx="2" fill="#3F3F46"/>
+    <rect x="162" y="54" width="12" height="16" rx="2" fill="#27272A"/>
+    <rect x="180" y="44" width="12" height="26" rx="2" fill="#3F3F46"/>
+    <rect x="198" y="56" width="12" height="14" rx="2" fill="#27272A"/>
+  </g>
+  <g transform="translate(335, 38)">
+    <line x1="25" y1="42" x2="95" y2="16" stroke="#3F3F46" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <line x1="25" y1="42" x2="95" y2="66" stroke="#3F3F46" stroke-width="1.4" stroke-dasharray="3 3"/>
+    <line x1="95" y1="16" x2="165" y2="42" stroke="#E07A38" stroke-width="1.6"/>
+    <line x1="95" y1="66" x2="165" y2="42" stroke="#E07A38" stroke-width="1.6"/>
+    <circle cx="25" cy="42" r="10" fill="#18181B" stroke="#E07A38" stroke-width="2"/>
+    <circle cx="95" cy="16" r="8" fill="#18181B" stroke="#FFFFFF" stroke-width="1.5"/>
+    <circle cx="95" cy="66" r="8" fill="#18181B" stroke="#FFFFFF" stroke-width="1.5"/>
+    <circle cx="165" cy="42" r="10" fill="#E07A38"/>
+  </g>
+
+  </g>
+
+  <!-- Bottom Left Title & Description -->
+  <text x="28" y="222" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" letter-spacing="-0.4">SonoGuard — Acoustic Mesh</text>
+  <text x="28" y="244" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#A1A1AA">Industrial helmet hazard detector sampling audio via MAX9867 codec,</text>
+  <text x="28" y="261" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#A1A1AA">running Cortex-M4F DSP inference & relaying low-latency BLE alerts.</text>
+
+  <!-- Bottom Right Tags -->
+  <rect x="472.4" y="274" width="79.6" height="24" rx="12" fill="none" stroke="#2E2E34" stroke-width="1"/><text x="512.2" y="289.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#D4D4D8">BLE Mesh</text><rect x="370.4" y="274" width="94.0" height="24" rx="12" fill="none" stroke="#2E2E34" stroke-width="1"/><text x="417.4" y="289.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#D4D4D8">Embedded C</text><rect x="254.0" y="274" width="108.4" height="24" rx="12" fill="none" stroke="#2E2E34" stroke-width="1"/><text x="308.2" y="289.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#D4D4D8">MAX32655FTHR</text>
+</svg>

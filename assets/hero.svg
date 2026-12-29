@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="Christy Roy — Robotics, Edge AI and Systems Engineer">
+  <defs>
+    <style>
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Architectural Stone Base (#E3E3E4 from RJV-09) -->
+  <rect x="0.5" y="0.5" width="1199" height="539" rx="22" fill="#E3E3E4" stroke="#C8C8CC" stroke-width="1"/>
+  <line x1="80" y1="78" x2="80" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="160" y1="78" x2="160" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="240" y1="78" x2="240" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="320" y1="78" x2="320" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="400" y1="78" x2="400" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="480" y1="78" x2="480" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="560" y1="78" x2="560" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="640" y1="78" x2="640" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="720" y1="78" x2="720" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="800" y1="78" x2="800" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="880" y1="78" x2="880" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="960" y1="78" x2="960" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="1040" y1="78" x2="1040" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="1120" y1="78" x2="1120" y2="460" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="28" y1="120" x2="1172" y2="120" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="28" y1="200" x2="1172" y2="200" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="28" y1="280" x2="1172" y2="280" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="28" y1="360" x2="1172" y2="360" stroke="#D5D5D8" stroke-width="0.75"/>
+    <line x1="28" y1="440" x2="1172" y2="440" stroke="#D5D5D8" stroke-width="0.75"/>
+
+  <!-- Top Navigation / Telemetry Strip -->
+  <g transform="translate(42, 30)">
+    <rect x="0" y="0" width="30" height="30" rx="7" fill="#080808"/>
+    <text x="15" y="19.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.5">CR</text>
+    <text x="42" y="13.5" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="800" fill="#0A0A0A" letter-spacing="1.4">CHRISTY ROY</text>
+    <circle cx="46" cy="24.5" r="3" fill="#16A34A" class="pulse"/>
+    <text x="55" y="27.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#494949" letter-spacing="0.8">SYS.ONLINE · KERALA, IN</text>
+
+    <text x="580" y="19" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#494949" letter-spacing="1.2">ROBOTICS &amp; AUTOMATION · QUANTUM MINOR</text>
+    <text x="1068" y="19" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#323232" letter-spacing="1">NO. 01/26</text>
+    <!-- Minimalist '=' menu icon from RJV-09 -->
+    <line x1="1088" y1="12" x2="1116" y2="12" stroke="#0A0A0A" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="1088" y1="19" x2="1116" y2="19" stroke="#0A0A0A" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <line x1="42" y1="76" x2="1158" y2="76" stroke="#CFCFD3" stroke-width="1"/>
+
+  <!-- MASSIVE WHITE KNOCKOUT / GHOST TYPOGRAPHY (Positioned cleanly behind center bust & lower open space) -->
+  <text x="415" y="428" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="168" font-weight="900" fill="#FFFFFF" letter-spacing="-7">CR—01</text>
+
+  <!-- CENTER-RIGHT GEOMETRIC ROBOTIC HEAD + BURNT-COPPER VISOR SILHOUETTE (RJV-09 x Zenrixa) -->
+  <g transform="translate(552, 92)">
+    <!-- Subtle orbital telemetry ring behind head -->
+    <circle cx="155" cy="175" r="142" fill="none" stroke="#C4C4C9" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="155" cy="175" r="172" fill="none" stroke="#D0D0D4" stroke-width="0.9"/>
+
+    <!-- Coordinate crosshair ticks -->
+    <line x1="155" y1="18" x2="155" y2="32" stroke="#494949" stroke-width="1.2"/>
+    <line x1="155" y1="318" x2="155" y2="332" stroke="#494949" stroke-width="1.2"/>
+    <line x1="-6" y1="175" x2="10" y2="175" stroke="#494949" stroke-width="1.2"/>
+    <line x1="300" y1="175" x2="316" y2="175" stroke="#494949" stroke-width="1.2"/>
+
+    <!-- Neck & Shoulder Mechanical Assembly -->
+    <path d="M 96 364 L 116 280 L 194 280 L 214 364 Z" fill="#0E0E11"/>
+    <path d="M 124 280 L 130 248 L 180 248 L 186 280 Z" fill="#27272A"/>
+    <line x1="138" y1="252" x2="138" y2="280" stroke="#71717A" stroke-width="2"/>
+    <line x1="155" y1="252" x2="155" y2="280" stroke="#D97236" stroke-width="2.2"/>
+    <line x1="172" y1="252" x2="172" y2="280" stroke="#71717A" stroke-width="2"/>
+
+    <!-- Shoulders / Collar armor -->
+    <path d="M 54 364 C 60 314, 90 292, 122 292 L 188 292 C 220 292, 250 314, 256 364 Z" fill="#0B0B0D"/>
+    <path d="M 78 364 C 82 330, 100 312, 124 310 L 186 310 C 210 312, 228 330, 232 364" fill="none" stroke="#3F3F46" stroke-width="1.2"/>
+
+    <!-- Main Cranial Shell -->
+    <path d="M 88 158 C 84 90, 114 48, 158 48 C 208 48, 232 90, 226 158 C 222 206, 200 248, 155 256 C 110 248, 92 206, 88 158 Z" fill="#121215" stroke="#323236" stroke-width="1.5"/>
+
+    <!-- White Ceramic Side Plates (RJV-09 aesthetic) -->
+    <path d="M 94 150 C 92 94, 118 58, 155 56 L 155 112 C 132 114, 118 128, 114 154 Z" fill="#FAFAFC"/>
+    <path d="M 155 56 C 194 58, 218 92, 216 146 L 196 146 C 192 120, 176 112, 155 112 Z" fill="#E4E4E7"/>
+
+    <!-- Burnt-Copper Optical Visor (Zenrixa signature!) -->
+    <path d="M 102 134 C 102 124, 114 118, 155 118 C 196 118, 208 124, 208 134 L 204 162 C 202 172, 186 176, 155 172 C 124 176, 108 172, 106 162 Z" fill="#C85A1E" stroke="#FDBA74" stroke-width="1.2"/>
+    <path d="M 114 128 C 126 123, 146 122, 168 123" fill="none" stroke="#FED7AA" stroke-width="2" stroke-linecap="round"/>
+    <line x1="116" y1="146" x2="194" y2="146" stroke="#7C2D12" stroke-width="1.2" opacity="0.6"/>
+
+    <!-- Jaw & Acoustic Grille -->
+    <path d="M 118 186 L 192 186 L 182 238 L 155 248 L 128 238 Z" fill="#18181B" stroke="#3F3F46" stroke-width="1"/>
+    <line x1="134" y1="204" x2="176" y2="204" stroke="#52525B" stroke-width="1.5"/>
+    <line x1="138" y1="214" x2="172" y2="214" stroke="#52525B" stroke-width="1.5"/>
+    <line x1="142" y1="224" x2="168" y2="224" stroke="#E07A38" stroke-width="1.8"/>
+
+    <!-- Ear Servo Actuator (RJV-09 mechanical dial) -->
+    <circle cx="88" cy="152" r="24" fill="#F4F4F5" stroke="#18181B" stroke-width="2"/>
+    <circle cx="88" cy="152" r="14" fill="#27272A"/>
+    <circle cx="88" cy="152" r="5.5" fill="#E07A38"/>
+    <circle cx="222" cy="152" r="20" fill="#27272A" stroke="#52525B" stroke-width="1.5"/>
+    <circle cx="222" cy="152" r="7.5" fill="#E4E4E7"/>
+
+    <!-- Floating Telemetry Callout -->
+    <g transform="translate(226, 52)">
+      <line x1="-22" y1="26" x2="0" y2="10" stroke="#323232" stroke-width="1"/>
+      <circle cx="-22" cy="26" r="2.8" fill="#E07A38"/>
+      <rect x="0" y="-6" width="128" height="36" rx="8" fill="#FFFFFF" stroke="#C8C8CE" stroke-width="1"/>
+      <text x="10" y="9" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="8.5" font-weight="700" fill="#0A0A0A">UNIT // CR-2026</text>
+      <text x="10" y="22" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="8" fill="#52525B">ROS2 · TINYML · CAN</text>
+    </g>
+  </g>
+
+  <!-- LEFT EDITORIAL HERO COPY (100% clean legibility over #E3E3E4) -->
+  <g transform="translate(42, 102)">
+    <text x="0" y="12" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#494949" letter-spacing="1.2">01/07  |  CHIEF R&amp;D @ NOXUS DYNAMICS · SOFTWARE HEAD @ IEDC</text>
+
+    <!-- Stacked Tight Editorial Headline -->
+    <text x="0" y="64" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#0A0A0A" letter-spacing="-1.6">CHANGING WHAT</text>
+    <text x="0" y="112" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#0A0A0A" letter-spacing="-1.6">EDGE ROBOTS</text>
+    <text x="0" y="160" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="800" fill="#0A0A0A" letter-spacing="-1.6">CAN BUILD<tspan fill="#C85A1E">.</tspan></text>
+
+    <!-- Two-tone concise pitch -->
+    <text x="0" y="198" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#18181B">Autonomous stacks, TinyML wearables &amp; physics digital twins —</text>
+    <text x="0" y="219" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="400" fill="#494949">engineered from CARLA simulation to bare-metal silicon.</text>
+
+    <!-- Pill Action Visuals (echoing Zenrixa CTA pair) -->
+    <g transform="translate(0, 248)">
+      <rect x="0" y="0" width="194" height="42" rx="21" fill="#080808"/>
+      <text x="22" y="25.5" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">8+ Shipped Systems</text>
+      <circle cx="171" cy="21" r="12" fill="#FFFFFF"/>
+      <path d="M 167 21 L 175 21 M 172 17.5 L 175.5 21 L 172 24.5" fill="none" stroke="#080808" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect x="206" y="0" width="154" height="42" rx="21" fill="#FFFFFF" stroke="#C4C4C8" stroke-width="1"/>
+      <text x="283" y="25.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#18181B">GATE 2027 (RA)</text>
+    </g>
+
+    <!-- Subtle hardware readout card bottom-left (RJV-09 media thumb echo) -->
+    <g transform="translate(0, 310)">
+      <rect x="0" y="0" width="84" height="42" rx="8" fill="#18181B"/>
+      <path d="M 14 28 L 28 16 L 40 24 L 54 12 L 70 28" fill="none" stroke="#E07A38" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="54" cy="12" r="2.5" fill="#FFFFFF"/>
+      <text x="96" y="17" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#18181B">Sim-to-Real Robotics Bench</text>
+      <text x="96" y="34" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#52525B">Jetson Orin · UNO Q · MAX32655FTHR</text>
+    </g>
+  </g>
+
+  <!-- RIGHT SPEC INDEX COLUMN (RJV-09 style — clean above ghost numbers) -->
+  <g transform="translate(925, 110)">
+    <text x="0" y="10" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" fill="#494949" letter-spacing="1.2">SPECIFICATIONS</text>
+    <line x1="0" y1="20" x2="230" y2="20" stroke="#C4C4C8" stroke-width="1"/>
+
+    <g transform="translate(0, 44)" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">
+      <text x="0" y="0" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#C85A1E" font-weight="700">01</text>
+      <text x="28" y="0" fill="#0A0A0A" font-weight="700">Edge AI &amp; TinyML</text>
+
+      <text x="0" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#494949" font-weight="700">02</text>
+      <text x="28" y="28" fill="#323232" font-weight="500">ROS 2 &amp; CARLA Sim</text>
+
+      <text x="0" y="56" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#494949" font-weight="700">03</text>
+      <text x="28" y="56" fill="#323232" font-weight="500">BLE Mesh &amp; CAN-Bus</text>
+
+      <text x="0" y="84" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#494949" font-weight="700">04</text>
+      <text x="28" y="84" fill="#323232" font-weight="500">5-DOF Digital Twins</text>
+    </g>
+
+    <!-- RJV-09 N —— P indicator -->
+    <g transform="translate(0, 168)">
+      <text x="0" y="4" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#0A0A0A">N</text>
+      <line x1="22" y1="-1" x2="205" y2="-1" stroke="#323232" stroke-width="1.2"/>
+      <text x="218" y="4" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="700" fill="#0A0A0A">P</text>
+    </g>
+
+    <text x="0" y="206" font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#323232">Saintgits College of Engineering</text>
+    <text x="0" y="224" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" fill="#0A0A0A">2024–2028 · CGPA 8.55</text>
+  </g>
+
+  <!-- BOTTOM FROSTED OBSIDIAN TELEMETRY BAR (Zenrixa signature) -->
+  <g transform="translate(28, 468)">
+    <rect x="0" y="0" width="1144" height="46" rx="13" fill="#080808" stroke="#2A2A2E" stroke-width="1"/>
+
+    <circle cx="28" cy="23" r="3.2" fill="#E07A38"/>
+    <text x="40" y="27" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#F4F4F5">2ND PRIZE · MAKERSPARK '26</text>
+
+    <line x1="265" y1="14" x2="265" y2="32" stroke="#2E2E34" stroke-width="1"/>
+    <circle cx="288" cy="23" r="3.2" fill="#E07A38"/>
+    <text x="300" y="27" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#F4F4F5">TOP 15 · DIGIKEY CONTEST</text>
+
+    <line x1="518" y1="14" x2="518" y2="32" stroke="#2E2E34" stroke-width="1"/>
+    <circle cx="541" cy="23" r="3.2" fill="#22C55E"/>
+    <text x="553" y="27" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#F4F4F5">3 RESEARCH INTERNSHIPS (CET · IIIT-K · SINRO)</text>
+
+    <line x1="922" y1="14" x2="922" y2="32" stroke="#2E2E34" stroke-width="1"/>
+    <circle cx="945" cy="23" r="3.2" fill="#E4E4E7"/>
+    <text x="957" y="27" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#A1A1AA">SAE BAJA INDIA · IEEE RAS</text>
+  </g>
+</svg>
