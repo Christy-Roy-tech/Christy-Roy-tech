@@ -95,7 +95,6 @@
 - `2ND PRIZE` **MakerSpark Hackathon** — *Twinkle* *(Technopark / IIITM-K, Dec 2026)*
 - `TOP 15` **DigiKey & Circuit Digest** — *SonoGuard* *("Learn, Build & Win", Oct 2026)*
 - `SHORTLISTED` **HQ SWC (Indian Army)** — *Automated Vehicle Trafficability Mapping* *(Nov 2026)*
-- `FINALIST` **Google Gemini Student Ambassador** *(May 2026)*
 
 </td>
     <td width="48%" valign="top">
